@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: deckforge-executor
+    runtime: node
+    rootDir: executor
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+    # Free tier — will sleep after 15 min inactivity, wakes in ~30s
